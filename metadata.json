@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Volunteer Command & Control System",
+  "description": "A professional real-time management system for rescue volunteers and command centers, featuring GPS tracking, attendance logging, and statistics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
